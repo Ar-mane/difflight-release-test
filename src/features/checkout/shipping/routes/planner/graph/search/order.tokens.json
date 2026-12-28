@@ -1,7 +1,0 @@
-{
-  "name": "shop",
-  "currency": "EUR",
-  "taxes": { "FR": 0.2, "DE": 0.19, "ES": 0.21 },
-  "retries": 5,
-  "timeout": 3000
-}
