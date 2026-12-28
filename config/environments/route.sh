@@ -1,6 +1,6 @@
 #!/bin/sh
-set -e
+set -eu
 for file in dist/*; do
   echo "Sending $file"
-  cp $file backup/
+  cp "$file" "backup/"
 done

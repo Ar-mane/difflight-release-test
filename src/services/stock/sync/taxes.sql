@@ -1,4 +1,5 @@
-SELECT id, total
+SELECT id, total, currency
 FROM orders
-WHERE country = 'FR'
+WHERE country IN ('FR', 'DE')
+  AND refunded = FALSE
 ORDER BY id;

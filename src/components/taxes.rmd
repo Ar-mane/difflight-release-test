@@ -1,0 +1,8 @@
+# taxes.rmd
+
+Written by hand for the warehouse of Paris.
+Doors open at 8:30, and the last truck leaves at 18:00.
+
+shelf 26: 45 boxes
+shelf 27: 60 boxes
+next check: Monday

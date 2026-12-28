@@ -1,10 +1,11 @@
 .summary {
-  display: block;
+  display: flex;
+  justify-content: space-between;
   padding: 10px;
-  color: #333;
+  color: var(--ink);
 }
 
 .summary .price {
   font-size: 14px;
-  float: right;
+  font-variant-numeric: tabular-nums;
 }

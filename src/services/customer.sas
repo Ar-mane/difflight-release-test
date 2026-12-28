@@ -2,6 +2,7 @@ Settings of the customer (sas)
 
 name = customer
 currency = EUR
-tax = 0.20
+tax = 0.21
 retries = 2
-enabled = false
+enabled = true
+owner = shop team

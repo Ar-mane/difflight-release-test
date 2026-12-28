@@ -3,4 +3,5 @@ shop:
   taxes:
     france: 0.2
     germany: 0.19
-  retries: 2
+    spain: 0.21
+  retries: 5
