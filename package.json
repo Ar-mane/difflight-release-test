@@ -1,0 +1,13 @@
+{
+  "name": "shop",
+  "version": "1.9.3",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
