@@ -52,7 +52,7 @@ export function Cart({ items, country, onRemove, onPay }: CartProps) {
         <small>Taxes of {country} included</small>
       </p>
       <button disabled={isPaying} onClick={pay}>
-        {isPaying ? 'Please wait…' : 'Pay now!'}
+        {isPaying ? 'Please wait…' : `Pay ${formatPrice(total)}`}
       </button>
     </section>
   );
