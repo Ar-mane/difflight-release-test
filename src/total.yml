@@ -1,0 +1,6 @@
+shop:
+  currency: EUR
+  taxes:
+    france: 0.2
+    germany: 0.19
+  retries: 2
