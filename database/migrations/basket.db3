@@ -1,7 +1,0 @@
-Settings of the basket (db3)
-
-name = basket
-currency = EUR
-tax = 0.20
-retries = 2
-enabled = false

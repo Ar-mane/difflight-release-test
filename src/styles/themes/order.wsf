@@ -1,7 +1,0 @@
-Settings of the order (wsf)
-
-name = order
-currency = EUR
-tax = 0.20
-retries = 2
-enabled = false
