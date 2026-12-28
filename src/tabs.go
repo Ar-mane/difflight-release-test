@@ -1,5 +1,7 @@
 package main
 
 func main() {
-	println("a")
+	if true {
+		println("a")
+	}
 }

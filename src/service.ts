@@ -57,10 +57,13 @@ export const value56 = 56;
 export const value57 = 57;
 export const value58 = 58;
 export const value59 = 59;
-export function total(items: Item[]): number {
-  const rate = 0.2;
-  const sum = items.reduce((all, item) => all + item.price, 0);
-  return sum * (1 + rate);
+export function total(items: Item[], country: Country): number {
+  const rate = findRate(country);
+  const sum = items.reduce((all, { price, quantity }) => all + price * quantity, 0);
+  if (sum === 0) {
+    return 0;
+  }
+  return round(sum * (1 + rate));
 }
 export const value65 = 65;
 export const value66 = 66;
@@ -197,7 +200,7 @@ export const value196 = 196;
 export const value197 = 197;
 export const value198 = 198;
 export const value199 = 199;
-export const value200 = 200;
+export const LIMIT = 500;
 export const value201 = 201;
 export const value202 = 202;
 export const value203 = 203;
@@ -327,7 +330,7 @@ export const value326 = 326;
 export const value327 = 327;
 export const value328 = 328;
 export const value329 = 329;
-export const value330 = 330;
+
 export const value331 = 331;
 export const value332 = 332;
 export const value333 = 333;
