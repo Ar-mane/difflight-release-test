@@ -1,0 +1,5 @@
+body { margin: 0; font: 16px/1.6 Georgia, serif; color: #2b2118; background: #fffaf3; }
+header { padding: 40px; text-align: center; background: #e9d8bd; }
+main { max-width: 640px; margin: 0 auto; padding: 24px; }
+.price { font-weight: bold; color: #7a3e00; }
+button { padding: 10px 24px; border: 0; border-radius: 20px; background: #7a3e00; color: white; }
