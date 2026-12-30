@@ -4,4 +4,5 @@ package api
 type Order struct {
 	Id    string
 	Total float64
+	Country string
 }

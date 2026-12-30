@@ -1,5 +1,6 @@
 exports[`shows the total 1`] = `
 <p class="total">
   Total: <strong>€8.00</strong>
+  <small>Taxes of FR included</small>
 </p>
 `;

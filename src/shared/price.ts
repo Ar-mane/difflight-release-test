@@ -2,7 +2,7 @@ const formatter = new Intl.NumberFormat('en', { style: 'currency', currency: 'EU
 
 /** Prices are in euros, never in cents. */
 export function formatPrice(price: number): string {
-  return formatter.format(price);
+  return formatter.format(Math.max(price, 0));
 }
 
 export function parsePrice(text: string): number {

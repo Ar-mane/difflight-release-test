@@ -1,20 +1,27 @@
+Table countries {
+  code char(2) [pk]
+  name varchar [not null]
+  tax_rate decimal [not null]
+}
+
 Table customers {
   id int [pk]
   name varchar [not null]
-  email varchar [not null]
+  email varchar [not null, unique]
+  country_code char(2) [not null, ref: > countries.code]
 }
 
 Table products {
   id int [pk]
   name varchar [not null]
-  price decimal [not null]
+  price decimal(10,2) [not null]
 }
 
 Table orders {
   id int [pk]
   customer_id int [not null, ref: > customers.id]
   status order_status
-  created_at timestamp
+  tax decimal(10,2) [not null]
 }
 
 Table order_lines {
@@ -26,4 +33,5 @@ Table order_lines {
 Enum order_status {
   open
   paid
+  refunded
 }

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { formatPrice } from '../legacy/price';
+import { formatPrice } from '../shared/price';
+import type { Country } from '../service';
 
 interface Item {
   id: string;
@@ -10,11 +11,12 @@ interface Item {
 
 interface CartProps {
   items: Item[];
+  country: Country;
   onRemove: (id: string) => void;
   onPay: () => void;
 }
 
-export function Cart({ items, onRemove, onPay }: CartProps) {
+export function Cart({ items, country, onRemove, onPay }: CartProps) {
   const [isPaying, setIsPaying] = useState(false);
   const total = useMemo(
     () => items.reduce((sum, item) => sum + item.price * item.quantity, 0),
@@ -35,11 +37,11 @@ export function Cart({ items, onRemove, onPay }: CartProps) {
       <h2>Your cart</h2>
       <ul>
         {items.map((item) => (
-          <li key={item.name}>
+          <li key={item.id}>
             <span>{item.name}</span>
             <span>{item.quantity}</span>
             <span>{formatPrice(item.price)}</span>
-            <button onClick={() => onRemove(item.id)}>
+            <button type="button" aria-label={`Remove ${item.name}`} onClick={() => onRemove(item.id)}>
               Remove
             </button>
           </li>
@@ -47,9 +49,10 @@ export function Cart({ items, onRemove, onPay }: CartProps) {
       </ul>
       <p className="total">
         Total: <strong>{formatPrice(total)}</strong>
+        <small>Taxes of {country} included</small>
       </p>
       <button disabled={isPaying} onClick={pay}>
-        {isPaying ? 'Please wait…' : 'Pay'}
+        {isPaying ? 'Please wait…' : `Pay ${formatPrice(total)}`}
       </button>
     </section>
   );

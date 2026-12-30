@@ -1,0 +1,5 @@
+// With a mistake, to see what the preview says
+Table invoices {
+  id int [pk]
+  order_id int [ref: > purchases.id]
+}

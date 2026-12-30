@@ -7,20 +7,24 @@
   <body>
     <header>
       <img src="tea.png" alt="A cup of tea" width="80" />
-      <h1>Welcome to the shop</h1>
-      <p>Fresh tea, every week.</p>
+      <h1>Welcome to the tea shop</h1>
+      <p>Fresh tea, every week, with the taxes of your country.</p>
     </header>
     <main>
       <h2 id="prices">Prices</h2>
       <ul>
         <li>Green tea <span class="price">€4</span></li>
         <li>Black tea <span class="price">€5</span></li>
+        <li>White tea <span class="price">€7</span></li>
       </ul>
       <form action="/subscribe">
         <input placeholder="Your e-mail" />
-        <button>Subscribe</button>
+        <button>Keep me posted</button>
       </form>
       <p><a href="#prices">Back to the prices</a> · <a href="https://example.com">Our partner</a></p>
     </main>
+    <script>
+      document.body.innerHTML = "<h1>A script ran. It must not, in a preview.</h1>";
+    </script>
   </body>
 </html>
