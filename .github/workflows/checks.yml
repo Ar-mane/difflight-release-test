@@ -1,0 +1,8 @@
+name: Checks
+on: pull_request
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # Slow enough to be seen running. One pull request fails on purpose, the other one passes
+      - run: sleep 240 && test "$GITHUB_HEAD_REF" != taxes
