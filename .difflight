@@ -1,0 +1,44 @@
+# How Difflight splits a change: in this order, and the last section that matches wins
+
+[Payment domain] icon=card color=purple focus
+src/features/checkout/payment/**
+
+[Shipping domain] icon=box color=blue focus
+src/features/checkout/shipping/**
+src/features/checkout/*.*
+
+[Search] icon=search color=teal
+src/features/search/**
+src/features/*.*
+
+[Back] icon=server color=orange
+src/api/**
+src/services/**
+
+[Front] icon=browser color=pink
+src/components/**
+src/hooks/**
+src/styles/**
+assets/**
+
+[Config and tools] icon=sliders
+config/**
+scripts/**
+tools/**
+*.env
+*.gradle
+*.yml
+
+[Tests] icon=flask color=green
+tests/**
+*.test.*
+
+[Docs] icon=book
+docs/**
+*.md
+
+[Ignored] icon=hidden folded
+*.csv
+*.jpg
+*.log
+*.pdf
