@@ -29,11 +29,11 @@ tools/**
 *.gradle
 *.yml
 
-[Tests] icon=flask color=green
+[Tests] icon=flask color=green list
 tests/**
 *.test.*
 
-[Docs] icon=book
+[Docs] icon=book list
 docs/**
 *.md
 
