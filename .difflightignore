@@ -1,0 +1,5 @@
+# Files that nobody has to review in Difflight
+/assets/
+/config/
+*.pdf
+src/**
