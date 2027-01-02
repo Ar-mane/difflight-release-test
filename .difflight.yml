@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Ar-mane/difflight/main/difflight.schema.json
 # How Difflight shows a review. https://github.com/Ar-mane/difflight#the-difflightyml-file
 
 # What a quick look is enough for. Only what is written here
@@ -58,7 +59,7 @@ hidden: |
 # In this order, and the last section that wants a file wins
 sections:
   - name: Payment domain
-    icon: card
+    icon: 💳
     color: purple
     focus: true
     files: |
@@ -106,7 +107,7 @@ sections:
       *.yml
 
   - name: Tests
-    icon: flask
+    icon: 🧪
     color: green
     list: true
     files: |
