@@ -119,3 +119,5 @@ sections:
     files: |
       docs/**
       *.md
+
+# What no section wants is in "Everything else", before the quick looks
