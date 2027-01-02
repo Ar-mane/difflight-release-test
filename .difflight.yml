@@ -1,0 +1,121 @@
+# How Difflight shows a review. https://github.com/Ar-mane/difflight#the-difflightyml-file
+
+# What a quick look is enough for. Only what is written here
+quick-look: |
+  # Lock files
+  *.lock
+  package-lock.json
+  npm-shrinkwrap.json
+  pnpm-lock.yaml
+  packages.lock.json
+  gradle.lockfile
+  .terraform.lock.hcl
+  Package.resolved
+  bun.lockb
+  go.sum
+
+  # Snapshots of the tests
+  *.snap
+  __snapshots__/
+  *-snapshots/
+
+  # Generated code
+  *.min.js
+  *.min.css
+  *.js.map
+  *.css.map
+  *.pb.go
+  *.pb.cc
+  *.pb.h
+  *_pb2.py
+  *_pb2_grpc.py
+  *.g.dart
+  *.g.cs
+  *.gen.ts
+  *.generated.*
+  *_generated.*
+  zz_generated*
+  __generated__/
+  is:generated
+
+  # Code of others
+  vendor/
+  node_modules/
+
+  # Moved or renamed, with nothing else changed
+  is:moved
+
+  # Only spaces and line breaks changed
+  is:whitespace
+
+# What nobody has to read: closed, at the end
+hidden: |
+  *.csv
+  *.jpg
+  *.log
+  *.pdf
+
+# In this order, and the last section that wants a file wins
+sections:
+  - name: Payment domain
+    icon: card
+    color: purple
+    focus: true
+    files: |
+      src/features/checkout/payment/**
+
+  - name: Shipping domain
+    icon: box
+    color: blue
+    focus: true
+    files: |
+      src/features/checkout/shipping/**
+      src/features/checkout/*.*
+
+  - name: Search
+    icon: search
+    color: teal
+    files: |
+      src/features/search/**
+      src/features/*.*
+
+  - name: Back
+    icon: server
+    color: orange
+    files: |
+      src/api/**
+      src/services/**
+
+  - name: Front
+    icon: browser
+    color: pink
+    files: |
+      src/components/**
+      src/hooks/**
+      src/styles/**
+      assets/**
+
+  - name: Config and tools
+    icon: sliders
+    files: |
+      config/**
+      scripts/**
+      tools/**
+      *.env
+      *.gradle
+      *.yml
+
+  - name: Tests
+    icon: flask
+    color: green
+    list: true
+    files: |
+      tests/**
+      *.test.*
+
+  - name: Docs
+    icon: book
+    list: true
+    files: |
+      docs/**
+      *.md
