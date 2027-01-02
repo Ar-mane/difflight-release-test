@@ -42,3 +42,5 @@ docs/**
 *.jpg
 *.log
 *.pdf
+
+# The files that match no section are shown last, in "Everything else"
