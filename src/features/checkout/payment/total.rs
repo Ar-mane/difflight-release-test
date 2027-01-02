@@ -1,7 +1,4 @@
 pub fn total(prices: &[f64], tax: f64) -> f64 {
-    let mut sum = 0.0;
-    for price in prices {
-        sum = sum + price;
-    }
+    let sum: f64 = prices.iter().sum();
     sum * (1.0 + tax)
 }
